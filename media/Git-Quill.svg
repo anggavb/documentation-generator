@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1280" viewBox="5 -6 1280 1280" role="img" aria-labelledby="title desc">
+  <title id="title">Git Quill — documentation-generator</title>
+  <desc id="desc">A turquoise and blue quill with three white Git commit rings along its shaft. A fountain pen nib draws a turquoise stroke.</desc>
+  <defs>
+    <linearGradient id="teal" gradientUnits="userSpaceOnUse" x1="553" y1="396" x2="717" y2="629">
+      <stop stop-color="#07e0c1"/>
+      <stop offset=".36" stop-color="#00c4b9"/>
+      <stop offset=".75" stop-color="#0097ab"/>
+      <stop offset="1" stop-color="#007898"/>
+    </linearGradient>
+    <linearGradient id="ocean" gradientUnits="userSpaceOnUse" x1="254" y1="1010" x2="1168" y2="62">
+      <stop stop-color="#041d56"/>
+      <stop offset=".27" stop-color="#002969"/>
+      <stop offset=".57" stop-color="#003871"/>
+      <stop offset="1" stop-color="#026c8d"/>
+    </linearGradient>
+    <linearGradient id="cobalt" gradientUnits="userSpaceOnUse" x1="630" y1="672" x2="815" y2="880">
+      <stop stop-color="#002896" stop-opacity="0"/>
+      <stop offset=".36" stop-color="#002d9b" stop-opacity=".37"/>
+      <stop offset=".76" stop-color="#0458c7" stop-opacity=".78"/>
+      <stop offset="1" stop-color="#0069e8"/>
+    </linearGradient>
+    <linearGradient id="ink" gradientUnits="userSpaceOnUse" x1="118" y1="1207" x2="870" y2="1162">
+      <stop stop-color="#00b1b0"/>
+      <stop offset=".6" stop-color="#00c7bf"/>
+      <stop offset="1" stop-color="#00acae"/>
+    </linearGradient>
+    <linearGradient id="nib-blue" gradientUnits="userSpaceOnUse" x1="118" y1="1210" x2="231" y2="1046">
+      <stop stop-color="#0954a8"/>
+      <stop offset=".72" stop-color="#052762"/>
+      <stop offset="1" stop-color="#041b4b"/>
+    </linearGradient>
+    <linearGradient id="steel" gradientUnits="userSpaceOnUse" x1="194" y1="1016" x2="278" y2="1065">
+      <stop stop-color="#5794be"/>
+      <stop offset=".12" stop-color="#e2f2ff"/>
+      <stop offset=".29" stop-color="#ffffff"/>
+      <stop offset=".76" stop-color="#f2f7ff"/>
+      <stop offset=".93" stop-color="#c2d5ec"/>
+      <stop offset="1" stop-color="#5982ae"/>
+    </linearGradient>
+    <linearGradient id="band" gradientUnits="userSpaceOnUse" x1="202" y1="1006" x2="283" y2="1052">
+      <stop stop-color="#00113b"/>
+      <stop offset=".23" stop-color="#06245e"/>
+      <stop offset=".64" stop-color="#031e54"/>
+      <stop offset="1" stop-color="#00123c"/>
+    </linearGradient>
+  </defs>
+  <path id="ink-stroke" fill="url(#ink)" d="M118 1210 C333 1166 675 1102 868 1162 Q870 1164 866 1164
+    C624 1127 288 1227 118 1210 Z"/>
+  <g id="feather">
+    <path id="turquoise-vane" fill="url(#teal)" d="M226 996
+      C228 807 266 694 356 574 C393 525 429 491 470 465
+      C445 515 441 563 469 618 C469 475 562 377 706 292
+      C881 189 1051 173 1173 56
+      C1124 190 1032 284 920 382 C723 573 401 845 247 1010 Z"/>
+    <path id="blue-vane" fill="url(#ocean)" d="M246 997 C375 828 681 575 909 371 C974 314 1042 268 1083 211 C1118 162 1150 108 1173 56
+      C1149 179 1130 351 1093 461 C1062 557 1017 594 898 640
+      C951 650 1008 641 1066 613 C1001 752 909 843 791 875
+      C708 898 605 891 536 938 C568 943 593 946 625 945
+      C542 1000 367 946 289 1028 Z"/>
+    <path id="blue-highlight" fill="url(#cobalt)" d="M246 997 C375 828 681 575 909 371 C974 314 1042 268 1083 211 C1118 162 1150 108 1173 56
+      C1149 179 1130 351 1093 461 C1062 557 1017 594 898 640
+      C951 650 1008 641 1066 613 C1001 752 909 843 791 875
+      C708 898 605 891 536 938 C568 943 593 946 625 945
+      C542 1000 367 946 289 1028 Z"/>
+  </g>
+  <g id="git-branch" fill="#ffffff">
+    <path id="shaft" d="M225 996 C278 924 348 855 424 784 L894 355
+      C964 305 1034 261 1083 211 C1038 284 984 344 924 387
+      L454 816 C380 884 318 948 269 1014 Z"/>
+    <path id="fork" d="M502 742 C587 655 706 650 807 715" fill="none" stroke="#ffffff" stroke-width="43" stroke-linecap="round"/>
+    <g id="commits" fill="#051e55" stroke="#ffffff" stroke-width="36">
+      <circle cx="439" cy="800" r="58"/>
+      <circle cx="909" cy="371" r="59"/>
+      <circle cx="807" cy="715" r="55"/>
+    </g>
+  </g>
+  <g id="pen">
+    <path id="nib" fill="url(#nib-blue)" d="M118 1210 Q137 1132 132 1087 Q173 1060 202 1022
+      L268 1057 Q248 1093 246 1140 Q177 1166 118 1210 Z"/>
+    <path id="slit" fill="#ffffff" d="M118 1210 Q149 1157 179 1112 L191 1120 Q157 1166 118 1210 Z"/>
+    <circle id="breather" cx="191" cy="1107" r="17.5" fill="#ffffff"/>
+    <path id="ferrule" fill="url(#steel)" d="M187 1021 L214 987 Q217 982 225 984
+      C251 989 279 1004 293 1020 Q298 1026 294 1032 L276 1071 Q272 1079 265 1073
+      C248 1055 217 1037 191 1032 Q182 1030 187 1021 Z"/>
+    <path id="collar" fill="url(#band)" d="M191 1018 L206 999 Q209 995 216 996
+      C243 1001 272 1017 286 1034 Q291 1040 287 1047 L276 1065
+      C256 1042 220 1022 191 1018 Z"/>
+  </g>
+</svg>
